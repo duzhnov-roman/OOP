@@ -1,0 +1,2 @@
+C:\Qt\Tools\mingw1310_64\bin\ar.exe qc libphonebook_core.a CMakeFiles/phonebook_core.dir/validation.cpp.obj CMakeFiles/phonebook_core.dir/contactstore.cpp.obj
+C:\Qt\Tools\mingw1310_64\bin\ranlib.exe libphonebook_core.a
